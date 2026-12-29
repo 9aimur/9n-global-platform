@@ -1,0 +1,43 @@
+@import "tailwindcss";
+@import "../../brand/tokens.css";
+
+/* Only the brand sheet's colours exist as classes; Tailwind's default palette is switched off. */
+@theme inline {
+  --color-*: initial;
+  --color-white: var(--surface);
+  --color-transparent: transparent;
+  --color-current: currentColor;
+  --color-brand: var(--brand-blue);
+  --color-accent: var(--brand-orange);
+  --color-sky: var(--brand-sky);
+  --color-light: var(--brand-light);
+  --color-alt: var(--surface-alt);
+  --color-line: var(--border);
+  --color-heading: var(--text-heading);
+  --color-body: var(--text-body);
+  --color-note: var(--text-note);
+  --font-sans: var(--font-inter), sans-serif;
+  --radius-card: 14px;
+  --radius-field: 10px;
+}
+
+@layer base {
+  body { @apply bg-white font-sans text-base text-body antialiased; }
+  h1, h2, h3 { @apply text-heading leading-tight tracking-tight text-balance; }
+  h1 { @apply font-extrabold; }
+  h2, h3 { @apply font-bold; }
+  :focus-visible { outline: 3px solid var(--brand-sky); outline-offset: 3px; }
+  .on-blue :focus-visible { outline-color: var(--surface); }
+  button:not(:disabled) { cursor: pointer; }
+}
+
+@utility wrap {
+  width: 100%;
+  max-width: 1200px;
+  margin-inline: auto;
+  padding-inline: 24px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after { animation: none !important; transition: none !important; }
+}

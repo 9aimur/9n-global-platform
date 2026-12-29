@@ -1,0 +1,19 @@
+/* 9N Global Recruitment design tokens. Source: brand/9N-Global-Website-Brand-Sheet.pdf.
+   Shared by the public website, Candidate Portal and Admin Portal. Add no other colours. */
+:root {
+  --brand-blue: #0f3f96;      /* main colour */
+  --brand-orange: #f07d1a;    /* buttons and small highlights only */
+  --brand-sky: #2e6bd1;       /* second blue, hover */
+  --brand-light: #bfd3f5;     /* on blue only */
+  --surface: #ffffff;
+  --surface-alt: #f4f6fa;
+  --border: #e2e7f0;
+  --text-heading: #0b1f44;
+  --text-body: #3b4658;
+  --text-note: #6a7487;
+  --font: "Inter", sans-serif;
+  --weight-title: 800; --weight-heading: 700; --weight-menu: 600; --weight-body: 400;
+  --radius-card: 14px; --radius-button: 999px; --radius-field: 10px;
+  --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px;
+  --space-6: 24px; --space-8: 32px; --space-12: 48px; --space-24: 96px;
+}
