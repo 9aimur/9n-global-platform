@@ -2,11 +2,11 @@
 
 This makes a **new, separate** Netlify site with a free address. Your current website and domain are not touched.
 
-Dragging the folder into Netlify is not suitable: that method is for finished static files, and this application must be built by Netlify. Netlify therefore reads the project from a private GitHub repository. Claude puts the files there; you do not type any Git commands.
+Dragging the folder into Netlify is not suitable: that method is for finished static files, and this application must be built by Netlify. Netlify therefore reads the project from a GitHub repository. Claude puts the files there; you do not type any Git commands.
 
 1. Open https://app.netlify.com and sign in.
 2. Choose **Add new project**, then **Import an existing project**.
-3. Choose **GitHub** and allow access to the new private repository only.
+3. Choose **GitHub** and allow access to `9n-global-platform` only.
 4. Select the repository. Netlify reads the build settings from the project, so leave them as shown.
 5. Give the site a name, for example `9n-global-test`. The address becomes `https://9n-global-test.netlify.app`.
 6. Open **Environment variables** on the same page and add:

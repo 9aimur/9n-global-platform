@@ -19,3 +19,4 @@ Commands: `npm run check` (lint, types, unit), `npm run build`, `npm run e2e`. N
 - `src/proxy.ts` closes both portals. Phase 03 must check the user again in every page and server action.
 - `/style-guide` shows all shared components and does not exist when `NEXT_PUBLIC_SITE_STAGE=live`.
 - Defaults used until the owner says otherwise: partner named beside the licence, white text on orange buttons, 90 days before reapplying, Bangla pages planned.
+- The GitHub repository is public by the owner's choice. Never commit candidate or employer data, real documents, keys, or internal business notes (`docs/01-website-audit.md`, `docs/08-roadmap.md` and `docs/internal/` are ignored; the owner has 01 and 08 in the Phase 02 ZIP).
